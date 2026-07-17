@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+    transition: 1s;
+}
+
+.header {
+  width: 100%;
+  height: 30vh;
+  background: rgb(75, 4, 189);
+  background-position: bottom;
+  padding: 20px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+}
+
+.input-section {
+  width: 100%;
+  padding: 20px;
+  color: grey;
+}
+.input-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-section form div {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+.input-section form div input {
+  height: 30px;
+  padding: 5px;
+  border-radius: 4px;
+  outline: none;
+  border: none;
+  box-shadow: 0px 0px 2px #000;
+}
+.input-section form div input:focus{
+    border: 1px solid rgb(75, 4, 189);
+}
+
+#btn {
+  height: 30px;
+  border-radius: 4px;
+  outline: none;
+  border: none;
+  font-size: 14px;
+  color: rgb(75, 4, 189);
+}
+#btn:hover {
+  background: rgb(75, 4, 189);
+color: #fff;
+}
+
+button {
+  cursor: pointer;
+}
+.crud-icon{
+    height: 30px;
+    width: 30px;
+    background: greenyellow;
+    border: none;
+    outline: none;
+    opacity: 0.5;
+}
+.crud-icon:hover{
+    opacity: 1;
+}
+
+.crud-btns{
+    display: none;
+}
+.todo-list {
+  min-height: 40vh;
+  padding: 20px;
+  width: 100%;
+  font-size: 14px;
+  border-top: 1px solid lightgrey;
+  color: grey;
+}
+table{
+    width: 100%;
+    text-align: center;
+}
+
+.table-header{
+    background: lightgrey;
+    border: none;
+    height: 30px;
+}
+tr{
+    height: 30px;
+}
+
+footer {
+  width: 100%;
+  padding: 20px;
+  background: rgb(75, 4, 189);
+  color: #fff;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px){
+    .input-section form {
+  flex-direction: row;
+}
+.input-section form div {
+  width: calc((100%)/3);
+}
+
+#btn {
+ width: calc(100% - (2*((100%)/3)));
+ margin-top: 22px;
+}
+}

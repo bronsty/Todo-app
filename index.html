@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Todo App</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h2>Smart Todo App</h2>
+      <p>Seamlessly manage your todo list all in one place.</p>
+    </header>
+
+    <main>
+      <section class="input-section">
+        <form action="">
+          <div class="task-cont">
+            <label for="task-text">Enter your task</label>
+            <input
+              type="text"
+              id="task-text"
+              placeholder="eg. Groceries shopping"
+            />
+          </div>
+          <div class="date-cont">
+            <label for="datetime-local">Set Date and Time</label>
+            <input type="datetime-local" name="" id="datetime-local" />
+          </div>
+          <button type="button" id="btn">✔️Add Task</button>
+        </form>
+      </section>
+
+      <section class="todo-list">
+        <table>
+          <tr class="table-header">
+            <th>Description</th>
+            <th>Date</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+
+          <tr>
+            <td>Groceries shopping</td>
+            <td>17/07/2026 9:00am</td>
+            <td>pending</td>
+            <td>
+                <button class="crud-icon">...</button>
+                <div class="crud-btns">
+              <button>Edit</button>
+              <button>Delete</button>
+              <button>Change status</button>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Groceries shopping</td>
+            <td>17/07/2026 9:00am</td>
+            <td>pending</td>
+            <td>
+                <button class="crud-icon">...</button>
+                <div class="crud-btns">
+              <button>Edit</button>
+              <button>Delete</button>
+              <button>Change status</button>
+              </div>
+            </td>
+          </tr>
+        </table>
+        <div class="no-data">
+          <p>Sorry! no task added at the moment</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>v1.0</p>
+      <p>Developed with ❤️ by Sikom Technologies</p>
+    </footer>
+    <script src="index.js"></script>
+  </body>
+</html>
